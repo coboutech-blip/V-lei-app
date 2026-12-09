@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#0c1015">
+  <meta name="description" content="Placar e histórico de partidas de tênis, tênis de mesa e vôlei.">
+  <title>Tuberão Vôlei</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="matchmaster.css">
+  <link rel="icon" href="icon-192.png">
+</head>
+<body>
+  <main id="app"></main>
+  <nav id="bottomNav" aria-label="Navegação principal"></nav>
+  <div id="dialogHost"></div>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="matchmaster.js"></script>
+  <script>
+    if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+      navigator.serviceWorker.register('./sw.js').catch(()=>{});
+    }
+  </script>
+</body>
+</html>
